@@ -1,0 +1,61 @@
+original_category_id,original_category_name,normalized_category_name,supercategory,annotation_count,image_count,common_material_category,common_class_id,mapping_decision,confidence,manual_verification_required
+0,Aluminium foil,aluminium foil,Aluminium foil,62,43,Metal,3,mapped_Metal,high,No
+1,Battery,battery,Battery,2,2,Ignore,255,ignored_non_target,high,No
+2,Aluminium blister pack,aluminium blister pack,Blister pack,6,6,Ignore,255,ignored_composite,high,Yes
+3,Carded blister pack,carded blister pack,Blister pack,1,1,Ignore,255,ignored_composite,high,Yes
+4,Other plastic bottle,other plastic bottle,Bottle,50,45,Plastic,0,mapped_Plastic,high,No
+5,Clear plastic bottle,clear plastic bottle,Bottle,285,225,Plastic,0,mapped_Plastic,high,No
+6,Glass bottle,glass bottle,Bottle,104,74,Glass,4,mapped_Glass_held_out,high,No
+7,Plastic bottle cap,plastic bottle cap,Bottle cap,209,185,Plastic,0,mapped_Plastic,high,No
+8,Metal bottle cap,metal bottle cap,Bottle cap,80,55,Metal,3,mapped_Metal,high,No
+9,Broken glass,broken glass,Broken glass,138,15,Glass,4,mapped_Glass_held_out,high,No
+10,Food Can,food can,Can,34,20,Metal,3,mapped_Metal,high,No
+11,Aerosol,aerosol,Can,10,10,Metal,3,mapped_Metal,high,No
+12,Drink can,drink can,Can,229,151,Metal,3,mapped_Metal,high,No
+13,Toilet tube,toilet tube,Carton,5,3,Cardboard,2,mapped_Cardboard,high,No
+14,Other carton,other carton,Carton,93,79,Cardboard,2,mapped_Cardboard,medium,Yes
+15,Egg carton,egg carton,Carton,11,9,Cardboard,2,mapped_Cardboard,high,No
+16,Drink carton,drink carton,Carton,45,41,Ignore,255,ignored_composite,high,Yes
+17,Corrugated carton,corrugated carton,Carton,64,41,Cardboard,2,mapped_Cardboard,high,No
+18,Meal carton,meal carton,Carton,30,27,Cardboard,2,mapped_Cardboard,medium,Yes
+19,Pizza box,pizza box,Carton,3,3,Cardboard,2,mapped_Cardboard,high,No
+20,Paper cup,paper cup,Cup,67,62,Paper,1,mapped_Paper,medium,Yes
+21,Disposable plastic cup,disposable plastic cup,Cup,104,91,Plastic,0,mapped_Plastic,high,No
+22,Foam cup,foam cup,Cup,13,11,Plastic,0,mapped_Plastic,medium,Yes
+23,Glass cup,glass cup,Cup,6,4,Glass,4,mapped_Glass_held_out,high,No
+24,Other plastic cup,other plastic cup,Cup,2,2,Plastic,0,mapped_Plastic,high,No
+25,Food waste,food waste,Food waste,8,7,Ignore,255,ignored_non_target,high,No
+26,Glass jar,glass jar,Glass jar,6,4,Glass,4,mapped_Glass_held_out,high,No
+27,Plastic lid,plastic lid,Lid,77,69,Plastic,0,mapped_Plastic,high,No
+28,Metal lid,metal lid,Lid,10,6,Metal,3,mapped_Metal,high,No
+29,Other plastic,other plastic,Other plastic,273,171,Plastic,0,mapped_Plastic,high,No
+30,Magazine paper,magazine paper,Paper,12,5,Paper,1,mapped_Paper_taco_only,high,No
+31,Tissues,tissues,Paper,42,36,Paper,1,mapped_Paper_taco_only,high,No
+32,Wrapping paper,wrapping paper,Paper,12,11,Paper,1,mapped_Paper_taco_only,high,No
+33,Normal paper,normal paper,Paper,82,68,Paper,1,mapped_Paper_taco_only,high,No
+34,Paper bag,paper bag,Paper bag,27,23,Paper,1,mapped_Paper_taco_only,high,No
+35,Plastified paper bag,plastified paper bag,Paper bag,0,0,Ignore,255,ignored_composite,high,No
+36,Plastic film,plastic film,Plastic bag & wrapper,451,310,Plastic,0,mapped_Plastic,high,No
+37,Six pack rings,six pack rings,Plastic bag & wrapper,5,4,Plastic,0,mapped_Plastic,high,No
+38,Garbage bag,garbage bag,Plastic bag & wrapper,31,20,Plastic,0,mapped_Plastic,high,No
+39,Other plastic wrapper,other plastic wrapper,Plastic bag & wrapper,260,184,Plastic,0,mapped_Plastic,high,No
+40,Single-use carrier bag,single use carrier bag,Plastic bag & wrapper,61,49,Plastic,0,mapped_Plastic,high,No
+41,Polypropylene bag,polypropylene bag,Plastic bag & wrapper,3,3,Plastic,0,mapped_Plastic,high,No
+42,Crisp packet,crisp packet,Plastic bag & wrapper,39,35,Ignore,255,ignored_composite,high,Yes
+43,Spread tub,spread tub,Plastic container,9,9,Plastic,0,mapped_Plastic,high,No
+44,Tupperware,tupperware,Plastic container,4,4,Plastic,0,mapped_Plastic,high,No
+45,Disposable food container,disposable food container,Plastic container,38,37,Plastic,0,mapped_Plastic,high,No
+46,Foam food container,foam food container,Plastic container,15,13,Plastic,0,mapped_Plastic,medium,Yes
+47,Other plastic container,other plastic container,Plastic container,6,6,Plastic,0,mapped_Plastic,high,No
+48,Plastic glooves,plastic gloves,Plastic glooves,4,4,Plastic,0,mapped_Plastic,high,No
+49,Plastic utensils,plastic utensils,Plastic utensils,37,29,Plastic,0,mapped_Plastic,high,No
+50,Pop tab,pop tab,Pop tab,99,71,Metal,3,mapped_Metal,high,No
+51,Rope & strings,rope & strings,Rope & strings,29,28,Ignore,255,ignored_non_target,high,No
+52,Scrap metal,scrap metal,Scrap metal,20,12,Metal,3,mapped_Metal,high,No
+53,Shoe,shoe,Shoe,7,6,Ignore,255,ignored_non_target,high,No
+54,Squeezable tube,squeezable tube,Squeezable tube,7,6,Ignore,255,ignored_composite,high,Yes
+55,Plastic straw,plastic straw,Straw,157,110,Plastic,0,mapped_Plastic,high,No
+56,Paper straw,paper straw,Straw,4,4,Paper,1,mapped_Paper_taco_only,high,No
+57,Styrofoam piece,styrofoam piece,Styrofoam piece,112,78,Plastic,0,mapped_Plastic,medium,Yes
+58,Unlabeled litter,unlabeled litter,Unlabeled litter,517,269,Ignore,255,ignored_unlabeled,high,No
+59,Cigarette,cigarette,Cigarette,667,227,Ignore,255,ignored_non_target,high,No

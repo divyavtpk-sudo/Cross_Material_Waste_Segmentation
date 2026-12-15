@@ -1,0 +1,66 @@
+original_dataset_name,original_category_name,mapped_material_category,common_class_id,known_or_held_out,mapping_confidence_status
+TACO,Aerosol,Metal,3,known,approved
+TACO,Aluminium blister pack,Ignore,255,ignore,ambiguous_composite
+TACO,Aluminium foil,Metal,3,known,approved
+TACO,Battery,Ignore,255,ignore,non_target_ignored
+TACO,Broken glass,Glass,4,held_out,approved
+TACO,Carded blister pack,Ignore,255,ignore,ambiguous_composite
+TACO,Cigarette,Ignore,255,ignore,non_target_ignored
+TACO,Clear plastic bottle,Plastic,0,known,approved
+TACO,Corrugated carton,Cardboard,2,known,approved
+TACO,Crisp packet,Ignore,255,ignore,ambiguous_composite
+TACO,Disposable food container,Plastic,0,known,approved
+TACO,Disposable plastic cup,Plastic,0,known,approved
+TACO,Drink can,Metal,3,known,approved
+TACO,Drink carton,Ignore,255,ignore,ambiguous_composite
+TACO,Egg carton,Cardboard,2,known,approved
+TACO,Foam cup,Plastic,0,known,approved
+TACO,Foam food container,Plastic,0,known,approved
+TACO,Food Can,Metal,3,known,approved
+TACO,Food waste,Ignore,255,ignore,non_target_ignored
+TACO,Garbage bag,Plastic,0,known,approved
+TACO,Glass bottle,Glass,4,held_out,approved
+TACO,Glass cup,Glass,4,held_out,approved
+TACO,Glass jar,Glass,4,held_out,approved
+TACO,Magazine paper,Paper,1,known,approved
+TACO,Meal carton,Cardboard,2,known,approved
+TACO,Metal bottle cap,Metal,3,known,approved
+TACO,Metal lid,Metal,3,known,approved
+TACO,Normal paper,Paper,1,known,approved
+TACO,Other carton,Cardboard,2,known,approved
+TACO,Other plastic,Plastic,0,known,approved
+TACO,Other plastic bottle,Plastic,0,known,approved
+TACO,Other plastic container,Plastic,0,known,approved
+TACO,Other plastic cup,Plastic,0,known,approved
+TACO,Other plastic wrapper,Plastic,0,known,approved
+TACO,Paper bag,Paper,1,known,approved
+TACO,Paper cup,Paper,1,known,approved
+TACO,Paper straw,Paper,1,known,approved
+TACO,Pizza box,Cardboard,2,known,approved
+TACO,Plastic bottle cap,Plastic,0,known,approved
+TACO,Plastic film,Plastic,0,known,approved
+TACO,Plastic glooves,Plastic,0,known,approved
+TACO,Plastic lid,Plastic,0,known,approved
+TACO,Plastic straw,Plastic,0,known,approved
+TACO,Plastic utensils,Plastic,0,known,approved
+TACO,Plastified paper bag,Ignore,255,ignore,ambiguous_composite
+TACO,Polypropylene bag,Plastic,0,known,approved
+TACO,Pop tab,Metal,3,known,approved
+TACO,Rope & strings,Ignore,255,ignore,non_target_ignored
+TACO,Scrap metal,Metal,3,known,approved
+TACO,Shoe,Ignore,255,ignore,non_target_ignored
+TACO,Single-use carrier bag,Plastic,0,known,approved
+TACO,Six pack rings,Plastic,0,known,approved
+TACO,Spread tub,Plastic,0,known,approved
+TACO,Squeezable tube,Ignore,255,ignore,ambiguous_composite
+TACO,Styrofoam piece,Plastic,0,known,approved
+TACO,Tissues,Paper,1,known,approved
+TACO,Toilet tube,Cardboard,2,known,approved
+TACO,Tupperware,Plastic,0,known,approved
+TACO,Unlabeled litter,Ignore,255,ignore,unannotated_ignored
+TACO,Wrapping paper,Paper,1,known,approved
+ZeroWaste,background,Background,5,known,approved
+ZeroWaste,rigid_plastic,Plastic,0,known,approved
+ZeroWaste,cardboard,Cardboard,2,known,approved
+ZeroWaste,metal,Metal,3,known,approved
+ZeroWaste,soft_plastic,Plastic,0,known,approved

@@ -1,0 +1,6 @@
+class_id,class_name,instances,pixel_count
+0,background,0,7757341780
+1,rigid_plastic,1769,67346189
+2,cardboard,17751,1004052017
+3,metal,382,9155923
+4,soft_plastic,6864,499524891

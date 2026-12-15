@@ -1,0 +1,6 @@
+original_category_id,original_category_name,normalized_category_name,in_labels_json,annotation_count,train_annotations,val_annotations,test_annotations,image_count_masks,raw_pixel_count,common_material_category,common_class_id,mapping_decision
+0,background,background,False,0,0,0,0,4503,7757341780,Background,5,mapped_Background
+1,rigid_plastic,rigid plastic,True,1769,1130,324,315,1357,67346189,Plastic,0,mapped_Plastic
+2,cardboard,cardboard,True,17751,11941,2361,3449,4208,1004052017,Cardboard,2,mapped_Cardboard
+3,metal,metal,True,382,259,60,63,346,9155923,Metal,3,mapped_Metal
+4,soft_plastic,soft plastic,True,6864,4672,942,1250,3241,499524891,Plastic,0,mapped_Plastic

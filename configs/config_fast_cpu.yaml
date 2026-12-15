@@ -1,0 +1,65 @@
+project:
+  name: Cross_Material_Waste_Segmentation
+  title: Cross-Material Open-Set Segmentation (Fast CPU Config)
+  seed: 42
+  device: cpu
+
+paths:
+  database_path: database/waste_project.db
+  raw_taco_dir: datasets/TACO
+  raw_zerowaste_dir: datasets/ZeroWaste
+  processed_dir: datasets/processed
+  images_dir: datasets/processed/images
+  masks_dir: datasets/processed/masks
+  splits_dir: datasets/processed/splits
+  dataset_reports_dir: datasets/dataset_reports
+  checkpoints_dir: checkpoints
+  results_dir: results
+  graphs_dir: results/graphs
+  predictions_dir: results/predictions
+  tables_dir: results/tables
+  logs_dir: results/experiment_logs
+  taxonomy_file: configs/taxonomy.json
+
+data:
+  image_size: [256, 256]
+  num_workers: 0
+  ignore_index: 255
+  unknown_index: 254
+  train_val_test_ratio: [0.7, 0.15, 0.15]
+  mean: [0.485, 0.456, 0.406]
+  std: [0.229, 0.224, 0.225]
+
+model:
+  backend: torchvision
+  architecture: lraspp
+  encoder_name: mobilenet_v3_large
+  encoder_weights: DEFAULT
+  num_classes: 6
+  embedding_dim: 256
+  prototype_temperature: 0.1
+  energy_temperature: 1.0
+  prototype_weight: 0.5
+  unknown_threshold: 0.55
+
+training:
+  epochs: 5
+  batch_size: 8
+  learning_rate: 0.0005
+  weight_decay: 0.0001
+  optimizer: adamw
+  scheduler: cosine
+  amp: false
+  freeze_backbone: true
+  prototype_momentum: 0.9
+  ce_weight: 1.0
+  dice_weight: 1.0
+  proto_loss_weight: 0.25
+  energy_loss_weight: 0.1
+  grad_clip_norm: 1.0
+  save_every: 1
+
+evaluation:
+  batch_size: 8
+  calibration_bins: 15
+  target_tpr: 0.95

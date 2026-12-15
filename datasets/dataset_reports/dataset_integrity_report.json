@@ -1,0 +1,50 @@
+{
+  "total_processed_unique": 6000,
+  "num_duplicates_detected": 0,
+  "duplicates_sample": [],
+  "num_dimension_mismatches": 0,
+  "num_failed_files": 0,
+  "split_breakdown": {
+    "taco_test": 225,
+    "taco_train": 1050,
+    "taco_val": 225,
+    "zerowaste_test": 929,
+    "zerowaste_train": 3002,
+    "zerowaste_val": 572
+  },
+  "pixel_distribution": {
+    "Plastic": 82419849,
+    "Paper": 1395890,
+    "Cardboard": 129618162,
+    "Metal": 3124927,
+    "Glass": 612983,
+    "Background": 1355403178,
+    "Ignore": 1075443
+  },
+  "cross_split_near_duplicates_removed": [
+    {
+      "dropped_sample_id": "zw_train_09_frame_003000",
+      "dropped_split": "train",
+      "matched_sample_id": "zw_test_09_frame_003000",
+      "matched_split": "test",
+      "dhash_distance": 1,
+      "pixel_mae": 0.64
+    },
+    {
+      "dropped_sample_id": "zw_val_01_frame_049000",
+      "dropped_split": "val",
+      "matched_sample_id": "zw_test_01_frame_049000",
+      "matched_split": "test",
+      "dhash_distance": 0,
+      "pixel_mae": 0.0
+    },
+    {
+      "dropped_sample_id": "zw_val_03_frame_049000",
+      "dropped_split": "val",
+      "matched_sample_id": "zw_test_03_frame_049000",
+      "matched_split": "test",
+      "dhash_distance": 0,
+      "pixel_mae": 0.526
+    }
+  ]
+}

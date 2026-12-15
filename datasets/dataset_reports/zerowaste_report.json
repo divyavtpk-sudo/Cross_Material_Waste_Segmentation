@@ -1,0 +1,49 @@
+{
+  "status": "ok",
+  "root_resolved": "datasets\\ZeroWaste\\splits_final_deblurred",
+  "total_images": 4503,
+  "splits": {
+    "train": {
+      "status": "ok",
+      "images": 3002,
+      "masks": 3002,
+      "has_labels_json": true
+    },
+    "val": {
+      "status": "ok",
+      "images": 572,
+      "masks": 572,
+      "has_labels_json": true
+    },
+    "test": {
+      "status": "ok",
+      "images": 929,
+      "masks": 929,
+      "has_labels_json": true
+    }
+  },
+  "classes": {
+    "0": "background",
+    "1": "rigid_plastic",
+    "2": "cardboard",
+    "3": "metal",
+    "4": "soft_plastic"
+  },
+  "instance_counts": {
+    "cardboard": 17751,
+    "metal": 382,
+    "soft_plastic": 6864,
+    "rigid_plastic": 1769
+  },
+  "pixel_counts": {
+    "background": 7757341780,
+    "cardboard": 1004052017,
+    "metal": 9155923,
+    "soft_plastic": 499524891,
+    "rigid_plastic": 67346189
+  },
+  "num_missing_masks": 0,
+  "num_dimension_mismatches": 0,
+  "num_unreadable_files": 0,
+  "num_duplicate_images": 0
+}

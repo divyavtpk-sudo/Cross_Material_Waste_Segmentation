@@ -1,0 +1,112 @@
+seed: 42
+
+dataset_selection:
+  datasets: [TACO, ZeroWaste]
+  splits:
+    train_ratio: 0.70
+    val_ratio: 0.15
+    test_ratio: 0.15
+
+taxonomy_settings:
+  known_classes: [0, 1, 2, 3, 4, 5]  # 0: Plastic, 1: Paper, 2: Cardboard, 3: Metal, 4: Glass, 5: Background
+  shared_cross_domain_classes: [0, 2, 3, 5]  # Excludes TACO-only Paper (1) and held-out Glass (4)
+  taco_only_classes: [1]  # Paper (present in TACO only)
+  primary_held_out_unknown: [4]  # Glass
+  secondary_held_out_unknown: [1]  # Paper
+
+unknown_material:
+  unknown_class_id: 254
+  ignore_index: 255
+  default_threshold: 0.55
+
+model:
+  backend: torchvision
+  architecture: deeplabv3plus
+  encoder_name: resnet50
+  embedding_dim: 256
+
+evaluation:
+  metrics: [known_class_miou, shared_class_miou, unknown_iou, auroc, aupr, fpr95, ece]
+  calibration_bins: 15
+  target_tpr: 0.95
+
+experiments:
+  joint_baseline:
+    description: "Closed-set joint baseline on TACO + ZeroWaste (all original annotations preserved)"
+    train_domains: [taco, zerowaste]
+    eval_domains: [taco, zerowaste]
+    held_out_classes: []
+    shared_eval_classes: [0, 2, 3, 5]
+    eval_masks_dir: datasets/processed/masks
+    checkpoint_name: joint_baseline_best.pt
+    use_prototypes: false
+    open_set_scoring: false
+
+  taco_to_zerowaste:
+    description: "Cross-domain transfer: train on TACO (Glass held out), evaluate shared classes on ZeroWaste"
+    train_domains: [taco]
+    val_domains: [taco]
+    eval_domains: [zerowaste]
+    held_out_classes: [4]
+    shared_eval_classes: [0, 2, 3, 5]
+    eval_masks_dir: datasets/processed/eval_masks/glass_holdout
+    checkpoint_name: taco_to_zerowaste_best.pt
+    use_prototypes: true
+    open_set_scoring: true
+
+  zerowaste_to_taco:
+    description: "Primary cross-domain open-set: train on ZeroWaste (Plastic/Cardboard/Metal/Background), evaluate on TACO with Glass (4) as UNKNOWN and Paper (1) excluded from shared mIoU"
+    train_domains: [zerowaste]
+    val_domains: [zerowaste]
+    eval_domains: [taco]
+    held_out_classes: [4]
+    shared_eval_classes: [0, 2, 3, 5]
+    eval_masks_dir: datasets/processed/eval_masks/glass_holdout
+    checkpoint_name: zerowaste_to_taco_best.pt
+    use_prototypes: true
+    open_set_scoring: true
+
+  open_set_glass_holdout:
+    description: "Primary open-set experiment: joint training with Glass (4) strictly excluded from known-class training and evaluated as UNKNOWN"
+    train_domains: [taco, zerowaste]
+    eval_domains: [taco, zerowaste]
+    held_out_classes: [4]
+    shared_eval_classes: [0, 2, 3, 5]
+    eval_masks_dir: datasets/processed/eval_masks/glass_holdout
+    checkpoint_name: open_set_glass_holdout_best.pt
+    use_prototypes: true
+    open_set_scoring: true
+
+  open_set_paper_holdout:
+    description: "Secondary open-set experiment: Paper (1) strictly excluded from known-class training and evaluated as UNKNOWN on TACO"
+    train_domains: [taco, zerowaste]
+    eval_domains: [taco, zerowaste]
+    held_out_classes: [1]
+    shared_eval_classes: [0, 2, 3, 5]
+    eval_masks_dir: datasets/processed/eval_masks/paper_holdout
+    checkpoint_name: open_set_paper_holdout_best.pt
+    use_prototypes: true
+    open_set_scoring: true
+
+  zerowaste_to_taco_msp_only:
+    description: "Confidence-only rejection ablation (no prototypes): train on ZeroWaste, evaluate MSP uncertainty on TACO with Glass (4) as UNKNOWN"
+    train_domains: [zerowaste]
+    val_domains: [zerowaste]
+    eval_domains: [taco]
+    held_out_classes: [4]
+    shared_eval_classes: [0, 2, 3, 5]
+    eval_masks_dir: datasets/processed/eval_masks/glass_holdout
+    checkpoint_name: zerowaste_to_taco_msp_only_best.pt
+    use_prototypes: false
+    open_set_scoring: true
+
+  open_set_glass_holdout_msp_only:
+    description: "Confidence-only rejection ablation (no prototypes): joint training with Glass (4) held out, MSP-only unknown scoring"
+    train_domains: [taco, zerowaste]
+    eval_domains: [taco, zerowaste]
+    held_out_classes: [4]
+    shared_eval_classes: [0, 2, 3, 5]
+    eval_masks_dir: datasets/processed/eval_masks/glass_holdout
+    checkpoint_name: open_set_glass_holdout_msp_only_best.pt
+    use_prototypes: false
+    open_set_scoring: true

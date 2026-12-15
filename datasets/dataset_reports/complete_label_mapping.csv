@@ -1,0 +1,66 @@
+Original dataset,Original category ID,Original category name,Normalized category name,Common material category,Common class ID,Annotation count,Mapping decision,Mapping justification,Confidence,Manual verification required
+TACO,0,Aluminium foil,aluminium foil,Metal,3,62,mapped_Metal,Clear single-material metal category in TACO (Aluminium foil).,high,No
+TACO,1,Battery,battery,Ignore,255,2,ignored_non_target,"Non-target waste (organic, rubber, textiles, battery, cigarette) outside 5 recyclable material classes.",high,No
+TACO,2,Aluminium blister pack,aluminium blister pack,Ignore,255,6,ignored_composite,Multi-material laminate/composite cannot be cleanly assigned to a single material stream.,high,Yes
+TACO,3,Carded blister pack,carded blister pack,Ignore,255,1,ignored_composite,Multi-material laminate/composite cannot be cleanly assigned to a single material stream.,high,Yes
+TACO,4,Other plastic bottle,other plastic bottle,Plastic,0,50,mapped_Plastic,Clear single-material plastic category in TACO (Bottle).,high,No
+TACO,5,Clear plastic bottle,clear plastic bottle,Plastic,0,285,mapped_Plastic,Clear single-material plastic category in TACO (Bottle).,high,No
+TACO,6,Glass bottle,glass bottle,Glass,4,104,mapped_Glass_held_out,Single-material glass item (TACO-only); preserved in masks and held out as UNKNOWN in primary open-set split.,high,No
+TACO,7,Plastic bottle cap,plastic bottle cap,Plastic,0,209,mapped_Plastic,Clear single-material plastic category in TACO (Bottle cap).,high,No
+TACO,8,Metal bottle cap,metal bottle cap,Metal,3,80,mapped_Metal,Clear single-material metal category in TACO (Bottle cap).,high,No
+TACO,9,Broken glass,broken glass,Glass,4,138,mapped_Glass_held_out,Single-material glass item (TACO-only); preserved in masks and held out as UNKNOWN in primary open-set split.,high,No
+TACO,10,Food Can,food can,Metal,3,34,mapped_Metal,Clear single-material metal category in TACO (Can).,high,No
+TACO,11,Aerosol,aerosol,Metal,3,10,mapped_Metal,Clear single-material metal category in TACO (Can).,high,No
+TACO,12,Drink can,drink can,Metal,3,229,mapped_Metal,Clear single-material metal category in TACO (Can).,high,No
+TACO,13,Toilet tube,toilet tube,Cardboard,2,5,mapped_Cardboard,Clear single-material cardboard category in TACO (Carton).,high,No
+TACO,14,Other carton,other carton,Cardboard,2,93,mapped_Cardboard,Generic carton category without sub-type detail; verify Cardboard (2) vs mixed beverage/coated carton.,medium,Yes
+TACO,15,Egg carton,egg carton,Cardboard,2,11,mapped_Cardboard,Clear single-material cardboard category in TACO (Carton).,high,No
+TACO,16,Drink carton,drink carton,Ignore,255,45,ignored_composite,Multi-material laminate/composite cannot be cleanly assigned to a single material stream.,high,Yes
+TACO,17,Corrugated carton,corrugated carton,Cardboard,2,64,mapped_Cardboard,Clear single-material cardboard category in TACO (Carton).,high,No
+TACO,18,Meal carton,meal carton,Cardboard,2,30,mapped_Cardboard,Takeaway food cartons may contain coated paperboard or liner layers; verify Cardboard (2) vs Ignore (255).,medium,Yes
+TACO,19,Pizza box,pizza box,Cardboard,2,3,mapped_Cardboard,Clear single-material cardboard category in TACO (Carton).,high,No
+TACO,20,Paper cup,paper cup,Paper,1,67,mapped_Paper,Paperboard cup typically has thin PE/PLA moisture lining; verify whether to keep as Paper (1) or Ignore (255).,medium,Yes
+TACO,21,Disposable plastic cup,disposable plastic cup,Plastic,0,104,mapped_Plastic,Clear single-material plastic category in TACO (Cup).,high,No
+TACO,22,Foam cup,foam cup,Plastic,0,13,mapped_Plastic,Expanded polystyrene foam cup (Plastic 0 per prior approval); visually distinct from rigid plastic.,medium,Yes
+TACO,23,Glass cup,glass cup,Glass,4,6,mapped_Glass_held_out,Single-material glass item (TACO-only); preserved in masks and held out as UNKNOWN in primary open-set split.,high,No
+TACO,24,Other plastic cup,other plastic cup,Plastic,0,2,mapped_Plastic,Clear single-material plastic category in TACO (Cup).,high,No
+TACO,25,Food waste,food waste,Ignore,255,8,ignored_non_target,"Non-target waste (organic, rubber, textiles, battery, cigarette) outside 5 recyclable material classes.",high,No
+TACO,26,Glass jar,glass jar,Glass,4,6,mapped_Glass_held_out,Single-material glass item (TACO-only); preserved in masks and held out as UNKNOWN in primary open-set split.,high,No
+TACO,27,Plastic lid,plastic lid,Plastic,0,77,mapped_Plastic,Clear single-material plastic category in TACO (Lid).,high,No
+TACO,28,Metal lid,metal lid,Metal,3,10,mapped_Metal,Clear single-material metal category in TACO (Lid).,high,No
+TACO,29,Other plastic,other plastic,Plastic,0,273,mapped_Plastic,Clear single-material plastic category in TACO (Other plastic).,high,No
+TACO,30,Magazine paper,magazine paper,Paper,1,12,mapped_Paper_taco_only,"Single-material paper category (TACO-only; excluded from shared cross-domain mIoU, held out in secondary experiment).",high,No
+TACO,31,Tissues,tissues,Paper,1,42,mapped_Paper_taco_only,"Single-material paper category (TACO-only; excluded from shared cross-domain mIoU, held out in secondary experiment).",high,No
+TACO,32,Wrapping paper,wrapping paper,Paper,1,12,mapped_Paper_taco_only,"Single-material paper category (TACO-only; excluded from shared cross-domain mIoU, held out in secondary experiment).",high,No
+TACO,33,Normal paper,normal paper,Paper,1,82,mapped_Paper_taco_only,"Single-material paper category (TACO-only; excluded from shared cross-domain mIoU, held out in secondary experiment).",high,No
+TACO,34,Paper bag,paper bag,Paper,1,27,mapped_Paper_taco_only,"Single-material paper category (TACO-only; excluded from shared cross-domain mIoU, held out in secondary experiment).",high,No
+TACO,35,Plastified paper bag,plastified paper bag,Ignore,255,0,ignored_composite,Multi-material laminate/composite cannot be cleanly assigned to a single material stream.,high,No
+TACO,36,Plastic film,plastic film,Plastic,0,451,mapped_Plastic,Clear single-material plastic category in TACO (Plastic bag & wrapper).,high,No
+TACO,37,Six pack rings,six pack rings,Plastic,0,5,mapped_Plastic,Clear single-material plastic category in TACO (Plastic bag & wrapper).,high,No
+TACO,38,Garbage bag,garbage bag,Plastic,0,31,mapped_Plastic,Clear single-material plastic category in TACO (Plastic bag & wrapper).,high,No
+TACO,39,Other plastic wrapper,other plastic wrapper,Plastic,0,260,mapped_Plastic,Clear single-material plastic category in TACO (Plastic bag & wrapper).,high,No
+TACO,40,Single-use carrier bag,single use carrier bag,Plastic,0,61,mapped_Plastic,Clear single-material plastic category in TACO (Plastic bag & wrapper).,high,No
+TACO,41,Polypropylene bag,polypropylene bag,Plastic,0,3,mapped_Plastic,Clear single-material plastic category in TACO (Plastic bag & wrapper).,high,No
+TACO,42,Crisp packet,crisp packet,Ignore,255,39,ignored_composite,Multi-material laminate/composite cannot be cleanly assigned to a single material stream.,high,Yes
+TACO,43,Spread tub,spread tub,Plastic,0,9,mapped_Plastic,Clear single-material plastic category in TACO (Plastic container).,high,No
+TACO,44,Tupperware,tupperware,Plastic,0,4,mapped_Plastic,Clear single-material plastic category in TACO (Plastic container).,high,No
+TACO,45,Disposable food container,disposable food container,Plastic,0,38,mapped_Plastic,Clear single-material plastic category in TACO (Plastic container).,high,No
+TACO,46,Foam food container,foam food container,Plastic,0,15,mapped_Plastic,Expanded polystyrene container (Plastic 0 per prior approval); visually distinct from rigid plastic.,medium,Yes
+TACO,47,Other plastic container,other plastic container,Plastic,0,6,mapped_Plastic,Clear single-material plastic category in TACO (Plastic container).,high,No
+TACO,48,Plastic glooves,plastic gloves,Plastic,0,4,mapped_Plastic,Clear single-material plastic category in TACO (Plastic glooves).,high,No
+TACO,49,Plastic utensils,plastic utensils,Plastic,0,37,mapped_Plastic,Clear single-material plastic category in TACO (Plastic utensils).,high,No
+TACO,50,Pop tab,pop tab,Metal,3,99,mapped_Metal,Clear single-material metal category in TACO (Pop tab).,high,No
+TACO,51,Rope & strings,rope & strings,Ignore,255,29,ignored_non_target,"Non-target waste (organic, rubber, textiles, battery, cigarette) outside 5 recyclable material classes.",high,No
+TACO,52,Scrap metal,scrap metal,Metal,3,20,mapped_Metal,Clear single-material metal category in TACO (Scrap metal).,high,No
+TACO,53,Shoe,shoe,Ignore,255,7,ignored_non_target,"Non-target waste (organic, rubber, textiles, battery, cigarette) outside 5 recyclable material classes.",high,No
+TACO,54,Squeezable tube,squeezable tube,Ignore,255,7,ignored_composite,Multi-material laminate/composite cannot be cleanly assigned to a single material stream.,high,Yes
+TACO,55,Plastic straw,plastic straw,Plastic,0,157,mapped_Plastic,Clear single-material plastic category in TACO (Straw).,high,No
+TACO,56,Paper straw,paper straw,Paper,1,4,mapped_Paper_taco_only,"Single-material paper category (TACO-only; excluded from shared cross-domain mIoU, held out in secondary experiment).",high,No
+TACO,57,Styrofoam piece,styrofoam piece,Plastic,0,112,mapped_Plastic,"Expanded polystyrene polymer (Plastic 0 per prior approval), visually distinct from rigid/film plastics.",medium,Yes
+TACO,58,Unlabeled litter,unlabeled litter,Ignore,255,517,ignored_unlabeled,Unidentified litter without material annotation; excluded via ignore_index=255.,high,No
+TACO,59,Cigarette,cigarette,Ignore,255,667,ignored_non_target,"Non-target waste (organic, rubber, textiles, battery, cigarette) outside 5 recyclable material classes.",high,No
+ZeroWaste,0,background,background,Background,5,0,mapped_Background,Implicit sem_seg=0 pixel value representing conveyor belt / non-waste background.,high,No
+ZeroWaste,1,rigid_plastic,rigid plastic,Plastic,0,1769,mapped_Plastic,Rigid polymer containers/bottles on conveyor; merged with soft_plastic into Plastic (0).,high,No
+ZeroWaste,2,cardboard,cardboard,Cardboard,2,17751,mapped_Cardboard,Pure corrugated/paperboard stream in ZeroWaste-f; maps directly to Cardboard (2).,high,No
+ZeroWaste,3,metal,metal,Metal,3,382,mapped_Metal,Ferrous/non-ferrous metal cans and scrap in ZeroWaste-f; maps directly to Metal (3).,high,No
+ZeroWaste,4,soft_plastic,soft plastic,Plastic,0,6864,mapped_Plastic,Plastic films/bags/wrappers on conveyor; merged with rigid_plastic into Plastic (0).,high,No
